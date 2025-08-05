@@ -9,7 +9,7 @@ function App() {
 
   return (
     <>
-      <div>Mini App + Vite + TS + React + Wagmi</div>
+      <div>Hello Farcaster</div>
       <ConnectMenu />
     </>
   );
